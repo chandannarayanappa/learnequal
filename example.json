@@ -1,0 +1,31 @@
+{
+  "filters": {
+    "language": "Spanish",
+    "format": "Text",
+    "offline_only": true,
+    "max_minutes": 45
+  },
+  "resources": [
+    {
+      "title": "Fraction practice packet",
+      "language": "Spanish",
+      "format": "Text",
+      "offline": true,
+      "minutes": 25
+    },
+    {
+      "title": "Geometry livestream",
+      "language": "Spanish",
+      "format": "Video",
+      "offline": false,
+      "minutes": 35
+    },
+    {
+      "title": "Number line worksheets",
+      "language": "Spanish",
+      "format": "Text",
+      "offline": true,
+      "minutes": 15
+    }
+  ]
+}
